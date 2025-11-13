@@ -1,1 +1,1 @@
-There is no documentation here, head to [the drunc wiki](https://github.com/DUNE-DAQ/drunc/wiki)!
+See more at the [the drunc wiki](https://github.com/DUNE-DAQ/drunc/wiki)!
