@@ -24,3 +24,9 @@ and now install like this:
 spack install grpc@1.75.0 ^abseil-cpp@20240722.0
 ```
 The installation will take a couple of minutes. 
+
+Once installed, you can load in `grpc` so if you build `druncschema` using `dbt-build` the `grpc_cpp_plugin` corresponding to the new installation will be picked up:
+```
+spack load grpc@1.75.0
+spack load gcc@13.2.0
+```
